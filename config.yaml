@@ -1,0 +1,61 @@
+# Configuration file for Object Detection Training
+# You can override any of these values via command-line arguments
+
+# Model configuration
+model:
+  num_classes: 3
+  input_size: 224
+
+# Training configuration
+training:
+  batch_size: 8
+  epochs: 50
+  learning_rate: 0.001
+  optimizer: "adam"
+  
+# Data configuration
+data:
+  data_dir: "data/voc2007"
+  num_workers: 0
+
+# Augmentation configuration
+augmentation:
+  horizontal_flip: 0.5
+  random_scale: 0.2
+  rotation: 10
+  brightness: 0.2
+
+# Training improvements
+improvements:
+  # Learning rate scheduler
+  lr_patience: 5
+  lr_factor: 0.5
+  
+  # Early stopping
+  early_stopping_patience: 10  # Set to 0 to disable
+  
+  # Gradient clipping
+  max_grad_norm: 1.0
+  
+  # Mixed precision (GPU only)
+  use_amp: false
+  
+  # Evaluation during training
+  eval_map_every: 10  # Evaluate mAP every N epochs (0 to disable)
+  
+  # Visualization
+  save_curves_every: 5  # Save training curves every N epochs
+  
+  # Checkpointing
+  max_checkpoints: 5  # Maximum number of checkpoints to keep
+
+# Experiment tracking
+wandb:
+  use_wandb: false
+  project: "object-detection-voc2007"
+  name: null  # Auto-generated if null
+
+# Checkpointing
+checkpoint:
+  checkpoint_dir: "checkpoints"
+  resume: null  # Path to checkpoint to resume from

@@ -1,0 +1,22 @@
+2026-01-08 14:07:23,119 - INFO - Initialized Weights & Biases tracking
+2026-01-08 14:07:23,121 - INFO - Loading dataset...
+Loading 5011 annotation files...
+Loaded 2809 images with target classes
+Dataset split:
+  Train: 1966 images
+  Val: 561 images
+  Test: 282 images
+2026-01-08 14:08:27,484 - INFO - Creating model...
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\asus\Dropbox\PC\Desktop\Object Detection\src\train.py", line 566, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\asus\Dropbox\PC\Desktop\Object Detection\src\train.py", line 396, in main
+    scheduler = ReduceLROnPlateau(
+        optimizer,
+    ...<3 lines>...
+        verbose=True
+    )
+TypeError: ReduceLROnPlateau.__init__() got an unexpected keyword argument 'verbose'

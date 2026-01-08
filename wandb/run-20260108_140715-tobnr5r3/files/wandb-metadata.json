@@ -1,0 +1,34 @@
+{
+  "os":  "Windows-11-10.0.26200-SP0",
+  "python":  "CPython 3.13.5",
+  "startedAt":  "2026-01-08T08:37:15.983364Z",
+  "args":  [
+    "--use_wandb",
+    "--use_amp",
+    "--eval_map_every",
+    "10",
+    "--early_stopping_patience",
+    "15"
+  ],
+  "program":  "-m src.train",
+  "git":  {
+    "remote":  "https://github.com/Rishivarshney100/Object-Detection-from-scratch.git",
+    "commit":  "501ea4b7c3ddb367dda2c6c6fdea40e0f5f5b790"
+  },
+  "email":  "rishi.varshney100@gmail.com",
+  "root":  "C:\\Users\\asus\\Dropbox\\PC\\Desktop\\Object Detection",
+  "host":  "Rishi",
+  "executable":  "C:\\Python313\\python.exe",
+  "cpu_count":  4,
+  "cpu_count_logical":  8,
+  "disk":  {
+    "/":  {
+      "total":  "510403088384",
+      "used":  "303238967296"
+    }
+  },
+  "memory":  {
+    "total":  "8314421248"
+  },
+  "writerId":  "vqs2339fbvvpkk8j89rmed3xax5xekk7"
+}

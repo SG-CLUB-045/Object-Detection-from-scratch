@@ -1,0 +1,71 @@
+_wandb:
+    value:
+        cli_version: 0.23.1
+        e:
+            1ve83fkveh1rip7obc9b3ihyr6h69z3l:
+                args:
+                    - --use_wandb
+                    - --eval_map_every
+                    - "10"
+                    - --early_stopping_patience
+                    - "15"
+                cpu_count: 4
+                cpu_count_logical: 8
+                disk:
+                    /:
+                        total: "510403088384"
+                        used: "303172784128"
+                email: rishi.varshney100@gmail.com
+                executable: C:\Python313\python.exe
+                git:
+                    commit: 501ea4b7c3ddb367dda2c6c6fdea40e0f5f5b790
+                    remote: https://github.com/Rishivarshney100/Object-Detection-from-scratch.git
+                host: Rishi
+                memory:
+                    total: "8314421248"
+                os: Windows-11-10.0.26200-SP0
+                program: -m src.train
+                python: CPython 3.13.5
+                root: C:\Users\asus\Dropbox\PC\Desktop\Object Detection
+                startedAt: "2026-01-08T08:39:51.443640Z"
+                writerId: 1ve83fkveh1rip7obc9b3ihyr6h69z3l
+        m: []
+        python_version: 3.13.5
+        t:
+            "1":
+                - 1
+                - 105
+            "2":
+                - 1
+                - 41
+                - 49
+                - 80
+                - 105
+            "3":
+                - 16
+            "4": 3.13.5
+            "5": 0.23.1
+            "8":
+                - 3
+            "12": 0.23.1
+            "13": windows-amd64
+batch_size:
+    value: 8
+early_stopping_patience:
+    value: 15
+epochs:
+    value: 50
+input_size:
+    value: 224
+learning_rate:
+    value: 0.001
+lr_patience:
+    value: 5
+max_grad_norm:
+    value: 1
+model:
+    value: custom_cnn
+optimizer:
+    value: Adam
+use_amp:
+    value: false

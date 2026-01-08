@@ -1,0 +1,55 @@
+2026-01-08 14:09:55,789 - INFO - Initialized Weights & Biases tracking
+2026-01-08 14:09:55,790 - INFO - Loading dataset...
+Loading 5011 annotation files...
+Loaded 2809 images with target classes
+Dataset split:
+  Train: 1966 images
+  Val: 561 images
+  Test: 282 images
+2026-01-08 14:10:02,733 - INFO - Creating model...
+2026-01-08 14:10:02,748 - INFO - Starting training...
+Epoch 0 [Train]:   0%|                                                                            | 0/246 [00:00<?, ?it/s]C:\Users\asus\AppData\Roaming\Python\Python313\site-packages\torch\utils\data\dataloader.py:665: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+Epoch 0 [Train]:   3%|▊                             | 7/246 [00:13<07:47,  1.96s/it, loss=6.0031, bbox=0.3141, cls=5.6890]
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\asus\Dropbox\PC\Desktop\Object Detection\src\train.py", line 570, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\asus\Dropbox\PC\Desktop\Object Detection\src\train.py", line 440, in main
+    train_metrics = train_epoch(
+        model, train_loader, criterion, optimizer, device, epoch,
+        scaler=scaler, use_amp=use_amp, max_grad_norm=args.max_grad_norm
+    )
+  File "C:\Users\asus\Dropbox\PC\Desktop\Object Detection\src\train.py", line 169, in train_epoch
+    pred_bboxes, pred_classes = model(images)
+                                ~~~~~^^^^^^^^
+  File "C:\Users\asus\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\asus\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "C:\Users\asus\Dropbox\PC\Desktop\Object Detection\src\model.py", line 62, in forward
+    x = self.pool1(torch.relu(self.bn1(self.conv1(x))))
+  File "C:\Users\asus\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\asus\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "C:\Users\asus\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\pooling.py", line 213, in forward
+    return F.max_pool2d(
+           ~~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<5 lines>...
+        return_indices=self.return_indices,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\asus\AppData\Roaming\Python\Python313\site-packages\torch\_jit_internal.py", line 622, in fn
+    return if_false(*args, **kwargs)
+  File "C:\Users\asus\AppData\Roaming\Python\Python313\site-packages\torch\nn\functional.py", line 830, in _max_pool2d
+    return torch.max_pool2d(input, kernel_size, stride, padding, dilation, ceil_mode)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
